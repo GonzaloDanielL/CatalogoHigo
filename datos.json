@@ -1,0 +1,152 @@
+{
+    "empresa": "Fundo La Kiarita",
+    "variedades": [
+        {
+            "id": "v1",
+            "nombre": "Toro Sentado",
+            "descripcion": "Variedad de gran tamaño y pulpa carnosa, ideal para consumo en fresco.",
+            "imagen": "imagenes/toro-sentado.jpg"
+        },
+        {
+            "id": "v2",
+            "nombre": "Black Mission",
+            "descripcion": "Reconocido por su color púrpura oscuro y sabor intenso a miel.",
+            "imagen": "imagenes/black-mission.jpg"
+        },
+        {
+            "id": "v3",
+            "nombre": "Higo Criollo",
+            "descripcion": "La variedad tradicional, rústica y perfecta para conservas artesanales.",
+            "imagen": "imagenes/higo-criollo.jpg"
+        },
+        {
+            "id": "v4",
+            "nombre": "Brown Turkey",
+            "descripcion": "Higo de piel color cobre, muy versátil tanto para dulces como salados.",
+            "imagen": "imagenes/brown-turkey.webp"
+        }
+    ],
+    "recetas": [
+        {
+            "id": "r1",
+            "categoria": "Dulces y Conservas",
+            "nombre": "Higos en almíbar",
+            "imagen": "imagenes/higos-en-almibar.jpg",
+            "ingredientes": [
+                "1kg de higos verdes",
+                "800g de azúcar",
+                "1 rama de canela",
+                "Agua"
+            ],
+            "preparacion": [
+                "Lavar los higos y pinchar la base.",
+                "Hervir en agua por 10 minutos y escurrir.",
+                "Preparar un almíbar con el azúcar, la canela y agua.",
+                "Cocinar los higos en el almíbar a fuego lento hasta que estén traslúcidos."
+            ]
+        },
+        {
+            "id": "r2",
+            "categoria": "Dulces y Conservas",
+            "nombre": "Mermelada de Higo",
+            "imagen": "imagenes/mermelada-de-higo.jpg",
+            "ingredientes": [
+                "1kg de higos maduros",
+                "500g de azúcar",
+                "Jugo de 1 limón"
+            ],
+            "preparacion": [
+                "Pelar y trocear los higos.",
+                "Macerar con el azúcar y el limón por 2 horas.",
+                "Cocinar a fuego medio revolviendo constantemente hasta lograr la consistencia deseada."
+            ]
+        },
+        {
+            "id": "r3",
+            "categoria": "Repostería",
+            "nombre": "Tarta de Higos Frescos",
+            "imagen": "imagenes/tarta-de-higos-frescos.jpg",
+            "ingredientes": [
+                "Base de masa quebrada",
+                "Higos frescos",
+                "Crema pastelera",
+                "Brillo para repostería"
+            ],
+            "preparacion": [
+                "Hornear la base de masa quebrada a ciegas.",
+                "Rellenar con una capa generosa de crema pastelera fría.",
+                "Decorar con láminas de higo fresco en forma de espiral.",
+                "Barnizar con brillo para proteger la fruta."
+            ]
+        },
+        {
+            "id": "r4",
+            "categoria": "Repostería",
+            "nombre": "Queque de Higo y Nueces",
+            "imagen": "imagenes/queque-de-higo-y-nueces.jpg",
+            "ingredientes": [
+                "2 tazas de harina",
+                "3 huevos",
+                "1 taza de higos picados",
+                "1/2 taza de nueces",
+                "200g de mantequilla"
+            ],
+            "preparacion": [
+                "Batir la mantequilla con el azúcar y agregar los huevos uno a uno.",
+                "Incorporar la harina tamizada y mezclar con los higos y nueces.",
+                "Hornear a 180°C por 45 minutos o hasta que el palillo salga limpio."
+            ]
+        },
+        {
+            "id": "r5",
+            "categoria": "Postres rápidos",
+            "nombre": "Higos con Yogurt y Miel",
+            "imagen": "imagenes/higos-con-yogurt-y-miel.webp",
+            "ingredientes": [
+                "Higos frescos",
+                "Yogurt griego natural",
+                "Miel de abeja",
+                "Granola"
+            ],
+            "preparacion": [
+                "Cortar los higos en cuartos.",
+                "Servir sobre una base de yogurt griego.",
+                "Rociar con miel y espolvorear granola para dar textura."
+            ]
+        },
+        {
+            "id": "r6",
+            "categoria": "Entradas y Salados",
+            "nombre": "Aperitivos con Jamón y Queso",
+            "imagen": "imagenes/aperitivos-con-jamon-y-queso.jpg",
+            "ingredientes": [
+                "Higos",
+                "Jamón serrano",
+                "Queso crema o cabra",
+                "Rúcula"
+            ],
+            "preparacion": [
+                "Hacer un corte en cruz en la parte superior del higo.",
+                "Rellenar con una porción de queso.",
+                "Envolver el higo con una lámina de jamón y servir sobre hojas de rúcula."
+            ]
+        },
+        {
+            "id": "r7",
+            "categoria": "Entradas y Salados",
+            "nombre": "Chutney de Higos",
+            "imagen": "imagenes/chutney-de-higos.jpg",
+            "ingredientes": [
+                "500g de higos",
+                "1 cebolla morada",
+                "1/2 taza de vinagre de manzana",
+                "Especias (clavo, jengibre)"
+            ],
+            "preparacion": [
+                "Sofreír la cebolla picada finamente.",
+                "Añadir los higos troceados, el vinagre, el azúcar y las especias.",
+                "Reducir a fuego lento hasta que tenga una textura similar a la mermelada agridulce."
+            ]
+        }
+    ]
+}

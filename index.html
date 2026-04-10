@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Higos | Fundo La Kiarita</title>
+  <meta name="description"
+    content="Descubre las variedades de higo y recetas artesanales del Fundo La Kiarita. Catálogo interactivo con higos en almíbar, mermeladas, tartas y más.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header>
+    <img src="imagenes/logo-web.png" alt="Logo Fundo La Kiarita" class="header-logo">
+    <p class="header-empresa" id="nombre-empresa">Fundo La Kiarita</p>
+    <h1>Catálogo de <span>Higos</span></h1>
+    <p class="header-desc">
+      Explora nuestras variedades seleccionadas y descubre recetas artesanales
+      elaboradas con el mejor higo de la región.
+    </p>
+  </header>
+
+  <!-- ═══════════ NAVEGACIÓN ═══════════ -->
+  <nav class="seccion-nav" aria-label="Secciones del catálogo">
+    <button id="btn-variedades" class="btn-seccion activo" onclick="mostrarSeccion('variedades')">
+      🌿 Variedades
+    </button>
+    <button id="btn-recetas" class="btn-seccion" onclick="mostrarSeccion('recetas')">
+      🍽️ Recetas
+    </button>
+  </nav>
+
+  <!-- ═══════════ MAIN ═══════════ -->
+  <main>
+
+    <!-- Panel: Variedades -->
+    <section id="panel-variedades" class="panel activo" aria-labelledby="titulo-variedades">
+      <div class="seccion-titulo">
+        <h2 id="titulo-variedades">Nuestras Variedades</h2>
+        <div class="titulo-linea"></div>
+        <p>Seleccionamos las mejores variedades de higo, cultivadas con cuidado artesanal.</p>
+      </div>
+      <div id="grid-variedades" class="grid-variedades"></div>
+    </section>
+
+    <!-- Panel: Recetas -->
+    <section id="panel-recetas" class="panel" aria-labelledby="titulo-recetas">
+      <div class="seccion-titulo">
+        <h2 id="titulo-recetas">Recetas con Higo</h2>
+        <div class="titulo-linea"></div>
+        <p>Desde conservas tradicionales hasta creaciones gourmet. Filtra por categoría.</p>
+      </div>
+      <div id="filtros-recetas" class="filtros-recetas" role="group" aria-label="Filtrar recetas por categoría"></div>
+      <div id="grid-recetas" class="grid-recetas"></div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ MODAL ═══════════ -->
+  <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal">
+      <button class="btn-cerrar" onclick="cerrarModal()" aria-label="Cerrar">✕</button>
+      <div id="modal-contenido"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <p>© 2025 <strong id="footer-empresa">Fundo La Kiarita</strong> · Catálogo Interactivo de Higos</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
